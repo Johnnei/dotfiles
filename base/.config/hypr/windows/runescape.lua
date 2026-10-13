@@ -1,7 +1,7 @@
 hl.window_rule({
-	name = "hide-explorer",
+	name = "hide-steam-overlay",
 
-	match = { class = "^explorer.exe$" },
+	match = { class = "^steam_app_2714039456$" },
 
 	workspace = "6 silent",
 })
