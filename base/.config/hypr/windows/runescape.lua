@@ -1,16 +1,8 @@
 hl.window_rule({
-	name = "hide-steam-overlay",
-
-	match = { class = "^steam_app_2714039456$" },
-
-	workspace = "6 silent",
-})
-
-hl.window_rule({
 	name = "stick-launcher-with-steam",
 
 	match = {
-		class = "^jagexlauncher.exe$",
+		class = "^steam_app_2714039456$",
 		title = "^Jagex Launcher$",
 	},
 
@@ -18,8 +10,30 @@ hl.window_rule({
 })
 
 hl.window_rule({
-	name = "rs3-render-tabbed",
-	match = { class = "^rs2client.exe$" },
+	name = "stick-runescape-on-2",
 
-	render_unfocused = true,
+	match = {
+		class = "^steam_app_2714039456$",
+		title = "^RuneScape$",
+	},
+
+	workspace = "2",
+})
+
+hl.window_rule({
+	name = "hide-steam-overlay",
+
+	match = {
+		class = "^steam_app_2714039456$",
+		xwayland = true,
+	},
+
+	opacity = "0 override 0 override",
+	no_blur = true,
+	no_shadow = true,
+	border_size = 0,
+	no_focus = true,
+	no_initial_focus = true,
+	size = "1 1",
+	move = "-100 -100",
 })
