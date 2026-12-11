@@ -2,7 +2,7 @@ hl.window_rule({
 	name = "stick-launcher-with-steam",
 
 	match = {
-		class = "^steam_app_2714039456$",
+		class = "^steam_app_(2714039456|2182804698)$",
 		title = "^Jagex Launcher$",
 	},
 
@@ -13,7 +13,7 @@ hl.window_rule({
 	name = "stick-runescape-on-2",
 
 	match = {
-		class = "^steam_app_2714039456$",
+		class = "^steam_app_(2714039456|2182804698)$",
 		title = "^RuneScape$",
 	},
 
@@ -24,7 +24,7 @@ hl.window_rule({
 	name = "hide-steam-overlay",
 
 	match = {
-		class = "^steam_app_2714039456$",
+		class = "^steam_app_(2714039456|2182804698)$",
 		xwayland = true,
 	},
 
