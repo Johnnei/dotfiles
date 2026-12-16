@@ -8,6 +8,25 @@ hl.window_rule({
 
 	workspace = "4",
 })
+hl.window_rule({
+	name = "stick-native-launcher-with-steam",
+
+	match = {
+		class = "^jagex-launcher$",
+	},
+
+	workspace = "4",
+})
+
+hl.window_rule({
+	name = "stick-native-runescape-on-2",
+
+	match = {
+		title = "^RuneScape$",
+	},
+
+	workspace = "2",
+})
 
 hl.window_rule({
 	name = "stick-runescape-on-2",
