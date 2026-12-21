@@ -1,17 +1,7 @@
 return {
   {
-    "neovim/nvim-lspconfig",
-    opts = {
-      setup = {
-        hls = function()
-          return true
-        end,
-      },
-    },
-  },
-  {
     'mrcjkb/haskell-tools.nvim',
-    version = '^6', -- Recommended
+    version = '^11',
     ft = { "haskell", "lhaskell", "cabal", "cabalproject" },
   },
 }
